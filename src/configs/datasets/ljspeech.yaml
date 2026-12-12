@@ -1,0 +1,5 @@
+root: data/LJSpeech-1.1
+segment_size: 8192
+val_size: 100
+seed: 42
+limit: null

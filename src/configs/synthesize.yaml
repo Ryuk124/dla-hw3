@@ -1,0 +1,16 @@
+defaults:
+  - datasets: custom_dir
+  - _self_
+checkpoint: artifacts/best.pt
+device: cuda
+text: null
+input_audio: null
+output_dir: outputs/synthesis
+acoustic_dir: saved/acoustic
+seed: 42
+hydra:
+  run:
+    dir: .
+  output_subdir: null
+  job:
+    chdir: false

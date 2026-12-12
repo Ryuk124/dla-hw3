@@ -1,0 +1,6 @@
+_target_: src.model.Generator
+n_mels: 80
+channels: 512
+rates: [8, 8, 2, 2]
+kernels: [16, 16, 4, 4]
+res_kernels: [3, 7, 11]
